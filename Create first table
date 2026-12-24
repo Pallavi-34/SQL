@@ -1,1 +1,1 @@
-
+Create table students(roll_no number(3),s_name varchar2(15), dob date);
